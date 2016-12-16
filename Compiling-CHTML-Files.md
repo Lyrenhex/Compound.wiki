@@ -3,7 +3,7 @@ Compound provides a simple compiler to do the actual task of transcluding the fi
 
 ## Basic Syntax
 The basic syntax of the compiler is  
-`/Compound$ python(3) main.py <CHTML input file> [optional flags]`
+`/Compound$ python(3) main.py <CHTML input file> [optional flags]`  
 This will create a HTML file from the CHTML file, with the name based off the CHTML file (input of `test.c.html` will, by default, output to `test.html`).
 
 ### Flag options
