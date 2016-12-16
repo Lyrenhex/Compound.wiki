@@ -4,6 +4,8 @@ The goal of Compound is to provide a clean, simple [transclusion](https://en.wik
 ### Why?
 Despite its vastness, HTML itself has no clean, official transclusion feature; the closest thing to transclusion in HTML is an `iframe`, which isn't appropriate for sticking a template at the top of each page. Thus, Compound hopes to allow you to `link` a file (within another), which will be inserted into the document when you compile it to standard HTML **(HTML including Compound extensions should henceforth be named `CHTML`, allowing us to distinguish between standard HTML and uncompiled Compound HTML.)**
 
+(CHTML files should have a file type of `.c.html`. This helps to distinguish that the file is CHTML (not standard HTML), but also allows existing HTML syntax highlighters to parse the file easily.)
+
 ## Syntax
 To transclude a file into another is as simple as:
 ```html
