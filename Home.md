@@ -13,7 +13,7 @@ To transclude a file into another is as simple as:
 ```
 Which will transclude the file "template.html" into the file that the transclusion was called from.
 
-*NOTE: Most browsers won't really support this syntax __at all__, and so these files should probably be saved as .chtml files and compiled prior to publish.*
+*NOTE: Most browsers won't really support this syntax __at all__, and so these files should probably be saved as .c.html files and compiled prior to publish.*
 
 ## Compiling a Compound File
 Compound provides a compiler for converting CHTML files to HTML. This compiler will be developed according to features that are considered essential to web development and should be features already in HTML.
