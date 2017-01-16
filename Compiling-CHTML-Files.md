@@ -6,6 +6,8 @@ The basic syntax of the compiler is
 `/Compound$ python(3) main.py <CHTML input file> [optional flags]`  
 This will create a HTML file from the CHTML file, with the name based off the CHTML file (input of `test.c.html` will, by default, output to `test.html`).
 
+The `CHTML input file` may also be replaced with a directory containing `.c.html` files. **Be warned that this isn't really tested yet against folders containing other file types, and _may_ screw things up in such a scenario.** See [[Advanced Compiling]].
+
 ### Flag options
 The following flags can be set on the compiler, which will affect the end result of the compilation.
 
